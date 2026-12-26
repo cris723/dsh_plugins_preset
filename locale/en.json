@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Dafeiyu whale-girl preset",
+    "description": "Adds the Dafeiyu (大肥鱼) agent preset: a playful blue-haired whale-girl voice with the full Standard mode toolset. After installation, choose 大肥鱼 under Custom in the task's Agent preset picker, or make it the new-task default in Settings → Agent presets. It changes only persona and display copy; permissions, sandbox, and tool behavior are unchanged. This is a fan-created character, not an official DeepSeek mascot."
+  }
+}
